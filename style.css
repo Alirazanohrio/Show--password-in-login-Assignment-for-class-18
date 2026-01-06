@@ -1,0 +1,29 @@
+
+.password-wrapper {
+    position: relative;
+    width: 300px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    padding-right: 40px; /* Icon ke liye jagah */
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+#toggleEye {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #666;
+}
+
+#toggleEye:hover {
+    color: #333;
+}
+
